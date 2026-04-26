@@ -1,6 +1,6 @@
 # Notes App
 
-Full-stack web application to create, edit, delete, archive, and list notes.
+Full-stack notes application built to demonstrate backend architecture, API design, and full data flow from client to database.
 
 ## Tech Stack
 
@@ -69,9 +69,21 @@ npm run dev
 - Frontend: http://localhost:5173
 - Backend: http://localhost:3000
 
+##  Preview
+![App Screenshot](./screenshot.png)
+
 ## Features
 - Create notes
 - Edit notes
 - Delete notes
 - Archive / Unarchive notes
 - View active and archived notes
+
+## Technical Decisions
+
+- Used a layered architecture (controllers / services) to separate concerns
+- Prisma ORM for database access and schema management
+- SQLite for simplicity and quick setup
+- Environment variables for database configuration
+
+
